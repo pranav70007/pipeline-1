@@ -205,3 +205,33 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Ignore PDFs, images, and JSON files (added by assistant)
+# These rules ignore common document formats and image files across the repo.
+# If you need to track specific JSON or image files, add an exception below using `!`.
+*.pdf
+*.PDF
+*.png
+*.PNG
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.gif
+*.GIF
+*.bmp
+*.BMP
+*.tiff
+*.TIFF
+*.tif
+*.TIF
+*.webp
+*.WEBP
+*.svg
+*.SVG
+*.json
+
+# Example: to keep a specific JSON tracked, add an exception like:
+# !/path/to/keep.json
+*.yml
+*.yaml
